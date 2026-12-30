@@ -283,22 +283,6 @@ def plot_sincs(wave):
 
     return
 
-    # CAUTION: don't call plot_sinc_demo with a large wave or it will
-    # fill memory and crash
-    plot_sinc_demo(short, 4)
-    thinkplot.config(xlabel='Time (s)')
-    thinkplot.save(root='sampling7',
-                   formats=FORMATS)
-
-    start = short.start + 0.004
-    duration = 0.00061
-    plot_sinc_demo(short, 4, start, duration)
-    thinkplot.config(xlabel='Time (s)',
-                     xlim=[start, start+duration],
-                     ylim=[-0.06, 0.17], legend=False)
-    thinkplot.save(root='sampling8',
-                   formats=FORMATS)
-
 
 def kill_yticklabels():
     axis = plt.gca()

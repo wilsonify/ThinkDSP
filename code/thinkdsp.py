@@ -1907,60 +1907,6 @@ def main():
     print(cos_cov, sin_cov, mag((cos_cov, sin_cov)))
     return
 
-    wfile = WavFileWriter()
-    for sig_cons in [
-        SinSignal,
-        TriangleSignal,
-        SawtoothSignal,
-        GlottalSignal,
-        ParabolicSignal,
-        SquareSignal,
-    ]:
-        print(sig_cons)
-        sig = sig_cons(440)
-        wave = sig.make_wave(1)
-        wave.apodize()
-        wfile.write(wave)
-    wfile.close()
-    return
-
-    signal = GlottalSignal(440)
-    signal.plot()
-    plt.show()
-    return
-
-    wfile = WavFileWriter()
-    for m in range(60, 0, -1):
-        wfile.write(make_note(m, 0.25))
-    wfile.close()
-    return
-
-    wave1 = make_note(69, 1)
-    wave2 = make_chord([69, 72, 76], 1)
-    wave = wave1 | wave2
-
-    wfile = WavFileWriter()
-    wfile.write(wave)
-    wfile.close()
-    return
-
-    sig1 = CosSignal(freq=440)
-    sig2 = CosSignal(freq=523.25)
-    sig3 = CosSignal(freq=660)
-    sig4 = CosSignal(freq=880)
-    sig5 = CosSignal(freq=987)
-    sig = sig1 + sig2 + sig3 + sig4
-
-    # wave = Wave(sig, duration=0.02)
-    # wave.plot()
-
-    wave = sig.make_wave(duration=1)
-    # wave.normalize()
-
-    wfile = WavFileWriter(wave)
-    wfile.write()
-    wfile.close()
-
 
 if __name__ == "__main__":
     main()
