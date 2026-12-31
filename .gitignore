@@ -22,5 +22,6 @@ book/thinkdsp.hind
 book/thinkdsp.css
 book/thinkdsp*.html
 book/thinkdsp*.png
+book/thinkdsp.tex
 __pycache__/
 *.pyc

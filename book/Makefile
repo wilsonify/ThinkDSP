@@ -25,8 +25,10 @@ hevea:
 	imagen -png thinkdsp
 	hacha thinkdsp.html
 	cp up.png next.png back.png html
-	cp custom.css thinkdsp.css
-	mv index.html thinkdsp.css thinkdsp*.html thinkdsp*.png *motif.gif html
+	@if [ -f custom.css ]; then cp custom.css thinkdsp.css; fi
+	@for f in index.html thinkdsp.css thinkdsp*.html thinkdsp*.png thinkdsp*motif.gif; do \
+		if [ -e "$$f" ]; then mv "$$f" html; fi; \
+	done
 
 DEST = /home/downey/public_html/greent/thinkdsp
 
