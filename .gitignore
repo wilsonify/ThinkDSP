@@ -1,1 +1,26 @@
 .ipynb_checkpoints/
+
+# Generated book output
+book/html/
+book/*.aux
+book/*.log
+book/*.dvi
+book/*.idx
+book/*.ilg
+book/*.ind
+book/*.toc
+book/*.out
+book/*.pdf
+book/*.ps
+book/*.haux
+book/*.hind
+book/*.image.out
+book/*.image.tex
+book/build.log
+book/thinkdsp.haux
+book/thinkdsp.hind
+book/thinkdsp.css
+book/thinkdsp*.html
+book/thinkdsp*.png
+__pycache__/
+*.pyc
